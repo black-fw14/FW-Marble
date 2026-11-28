@@ -107,6 +107,13 @@ html{
   .hello nav article{
     grid-area: A;
 }
+    .hello nav article p{
+  font-size: 20px;
+}
+.hello nav article span{
+  font-size: 10px;
+}
+
 }
 /*End of Hello Page           ------------------------------            */
 /*Beg of prodect Page         ------------------------------            */
