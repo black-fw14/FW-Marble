@@ -102,16 +102,14 @@ html{
     display: none;
   }
   .hello nav{
-    grid-template-areas: "A A";
-  }
-  .hello nav article{
-    grid-area: A;
+    display:block;
 }
     .hello nav article p{
   font-size: 20px;
 }
 .hello nav article span{
   font-size: 10px;
+    line-height:13px;
 }
 
 }
