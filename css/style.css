@@ -103,6 +103,7 @@ html{
   }
   .hello nav{
     display:block;
+      margin:10px;
 }
     .hello nav article p{
   font-size: 20px;
