@@ -95,6 +95,9 @@ html{
   background-color: var(--main-color3);
 }
 @media (max-width:768px) {
+    .hello header{
+        justify-content:flex-start;
+    }
   .hello header img{
     display: none;
   }
