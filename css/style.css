@@ -56,7 +56,8 @@ html{
 /*end Head  ----------- */
 /*Beg nav   ----------- */
 .hello nav{
-  margin: 20px 110px;
+width: var(--main-width);
+  margin: 20px auto;
   display: grid;
   grid-template-columns: 30% 1fr;
   gap: 30px;
